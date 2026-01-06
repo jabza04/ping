@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "296187352862",
+    "project_id": "labpingping-87a50",
+    "storage_bucket": "labpingping-87a50.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:296187352862:android:110d1086c172e4be151b0f",
+        "android_client_info": {
+          "package_name": "com.example.contact_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgOyiB0yuid_QRwG-Lv6OMpQadSmmdPaQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
